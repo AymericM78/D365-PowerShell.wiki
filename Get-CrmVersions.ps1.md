@@ -11,11 +11,11 @@
 * .NET Framework 4.6.2
 
 ### Usage 
-Provide script parameters : 
-* **login **: Specifies the user's identification name associated with the credentials (like 'admin@contoso.com')
+Provide the following script parameters before execution: 
+* **login ** : Specifies the user's identification name associated with the credentials (like 'admin@contoso.com')
 * **password** : Specifies the password for the user name associated with the credentials (like 'IwillNotGiveMyPasswordInPlainTextOnAPublicWebSite')
-* **region **: Deployment Region where your instances are located (NorthAmerica, EMEA, APAC, SouthAmerica, Oceania, JPN, CAN, IND, and NorthAmerica2)
-* **authType **: Authentication type to connect to Dynamics 365 instance 
+* **region ** : Deployment Region where your instances are located (NorthAmerica, EMEA, APAC, SouthAmerica, Oceania, JPN, CAN, IND, and NorthAmerica2)
+* **authType ** : Authentication type to connect to Dynamics 365 instance 
    - AD and IFD are permitted for Customer Engagement on-premises instances only.
    - OAuth is permitted for Customer Engagement and on-premises instances.
    - Office365 is permitted for Customer Engagement instances only.
