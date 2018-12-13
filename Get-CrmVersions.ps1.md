@@ -4,6 +4,7 @@
 * Provide a consolidated view on D365 / CDS instances and solutions versions
 * Export selected lines to CSV format for Excel.
 
+![](https://github.com/AymericM78/D365-PowerShell/raw/master/img/Get-CrmVersions%20-%20UI.png)
 
 ### Requirements
 * User account with admin role on D365/CDS instances
