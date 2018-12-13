@@ -1,8 +1,8 @@
 ## Get-CrmVersions.ps1
 
 ### Purpose
-Provide a consolidated view on D365 / CDS instances and solutions versions
-Export selected lines to CSV format for Excel.
+* Provide a consolidated view on D365 / CDS instances and solutions versions
+* Export selected lines to CSV format for Excel.
 
 
 ### Requirements
