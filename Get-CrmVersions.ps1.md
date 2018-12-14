@@ -1,4 +1,4 @@
-## [Get-CrmVersions.ps1](https://github.com/AymericM78/D365-PowerShell/blob/master/Get-CrmVersions.ps1) : 
+## [Get-CrmVersions.ps1 : click HERE to download the script](https://github.com/AymericM78/D365-PowerShell/blob/master/Get-CrmVersions.ps1)
 
 ## Purpose
 * Provide a consolidated view on D365 / CDS instances and solutions versions
